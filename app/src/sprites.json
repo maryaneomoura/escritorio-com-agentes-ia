@@ -1,0 +1,578 @@
+{
+ "pesquisa-nacional": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "pesquisa-local": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 72,
+    "y": 96,
+    "width": 204,
+    "height": 336
+   },
+   {
+    "x": 408,
+    "y": 60,
+    "width": 204,
+    "height": 360
+   },
+   {
+    "x": 744,
+    "y": 48,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1416,
+    "y": 48,
+    "width": 192,
+    "height": 360
+   }
+  ]
+ },
+ "qualificacao": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 72,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 420,
+    "y": 36,
+    "width": 192,
+    "height": 384
+   },
+   {
+    "x": 756,
+    "y": 24,
+    "width": 180,
+    "height": 384
+   },
+   {
+    "x": 1080,
+    "y": 36,
+    "width": 192,
+    "height": 384
+   },
+   {
+    "x": 1428,
+    "y": 24,
+    "width": 180,
+    "height": 384
+   }
+  ]
+ },
+ "crm": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "prospeccao": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "propostas": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 72,
+    "y": 96,
+    "width": 204,
+    "height": 336
+   },
+   {
+    "x": 408,
+    "y": 60,
+    "width": 204,
+    "height": 360
+   },
+   {
+    "x": 744,
+    "y": 48,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1416,
+    "y": 48,
+    "width": 192,
+    "height": 360
+   }
+  ]
+ },
+ "crescimento": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "direcao": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "estrategia": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "textos": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "conteudo": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "video": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "design": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "publico": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 72,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 420,
+    "y": 36,
+    "width": 192,
+    "height": 384
+   },
+   {
+    "x": 756,
+    "y": 24,
+    "width": 180,
+    "height": 384
+   },
+   {
+    "x": 1080,
+    "y": 36,
+    "width": 192,
+    "height": 384
+   },
+   {
+    "x": 1428,
+    "y": 24,
+    "width": 180,
+    "height": 384
+   }
+  ]
+ },
+ "metricas": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 84,
+    "y": 96,
+    "width": 192,
+    "height": 336
+   },
+   {
+    "x": 420,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 756,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1428,
+    "y": 48,
+    "width": 180,
+    "height": 360
+   }
+  ]
+ },
+ "campanhas": {
+  "width": 1680,
+  "height": 456,
+  "frames": [
+   {
+    "x": 72,
+    "y": 96,
+    "width": 204,
+    "height": 336
+   },
+   {
+    "x": 408,
+    "y": 60,
+    "width": 204,
+    "height": 360
+   },
+   {
+    "x": 744,
+    "y": 48,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1080,
+    "y": 60,
+    "width": 192,
+    "height": 360
+   },
+   {
+    "x": 1416,
+    "y": 48,
+    "width": 192,
+    "height": 360
+   }
+  ]
+ }
+}

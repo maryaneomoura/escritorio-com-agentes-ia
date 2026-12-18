@@ -1,0 +1,9 @@
+.scene-status-running{background:#3d9470}
+.scene-status-idle{background:#8a9584;color:#18261f}
+.scene-status-paused{background:#cf9a41;color:#30250e}
+.scene-status-error{background:#b75748}
+.scene-status-unknown{background:#777773}
+.scene-avatar{display:block;flex-shrink:0;overflow:hidden;border:1px solid #c9bca4;border-radius:7px;background-color:#443c31;background-repeat:no-repeat}
+.scene-avatar.large{margin:18px 0;border-radius:10px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(min-width:851px){.content-grid{grid-template-columns:minmax(0,1fr) 255px}}

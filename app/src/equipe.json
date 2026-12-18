@@ -1,0 +1,178 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "imagem": "pesquisa-nacional",
+    "nome": "Vicente",
+    "funcao": "Pesquisa nacional",
+    "missao": "Pesquisar empresas de fora da região que combinem com o cliente ideal, sempre com fonte.",
+    "entrega": "Lista de empresas com evidências.",
+    "equipe": "comercial",
+    "posto": "desk-national",
+    "sala": "commercial"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "imagem": "pesquisa-local",
+    "nome": "Laura",
+    "funcao": "Pesquisa local",
+    "missao": "Pesquisar empresas da região e confirmar pelo endereço que é a empresa certa.",
+    "entrega": "Lista local verificada.",
+    "equipe": "comercial",
+    "posto": "desk-local",
+    "sala": "commercial"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "imagem": "qualificacao",
+    "nome": "Nicole",
+    "funcao": "Qualificação",
+    "missao": "Avaliar as empresas pelos critérios definidos e explicar o motivo.",
+    "entrega": "Classificação com justificativa.",
+    "equipe": "comercial",
+    "posto": "desk-qualification",
+    "sala": "commercial"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "imagem": "crm",
+    "nome": "Otto",
+    "funcao": "CRM",
+    "missao": "Manter o cadastro organizado, sem duplicados e com o próximo passo.",
+    "entrega": "Cadastro revisado.",
+    "equipe": "comercial",
+    "posto": "desk-crm",
+    "sala": "commercial"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000005",
+    "imagem": "prospeccao",
+    "nome": "Noah",
+    "funcao": "Prospecção",
+    "missao": "Preparar planos e rascunhos de abordagem. Não envia nada.",
+    "entrega": "Rascunhos para aprovação.",
+    "equipe": "comercial",
+    "posto": "desk-prospect",
+    "sala": "meeting"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000006",
+    "imagem": "propostas",
+    "nome": "Olivia",
+    "funcao": "Criação e propostas",
+    "missao": "Estruturar conceitos e propostas a partir do briefing.",
+    "entrega": "Proposta em rascunho.",
+    "equipe": "comercial",
+    "posto": "desk-creative",
+    "sala": "production"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000007",
+    "imagem": "crescimento",
+    "nome": "Dante",
+    "funcao": "Crescimento e anúncios",
+    "missao": "Planejar mídia com hipótese, verba máxima e critério para parar.",
+    "entrega": "Plano de mídia.",
+    "equipe": "comercial",
+    "posto": "desk-growth",
+    "sala": "production"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000008",
+    "imagem": "direcao",
+    "nome": "Alex",
+    "funcao": "Direção",
+    "missao": "Dar o briefing, aprovar as entregas e decidir o que sai.",
+    "entrega": "Decisões e aprovações.",
+    "equipe": "direcao",
+    "posto": "desk-ceo",
+    "sala": "ceo"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000009",
+    "imagem": "estrategia",
+    "nome": "Davi",
+    "funcao": "Estratégia de marketing",
+    "missao": "Definir posicionamento, público, objetivos e plano de campanha com hipóteses e prioridades explícitas.",
+    "entrega": "Plano de campanha, proposta de valor e prioridades.",
+    "equipe": "marketing",
+    "posto": "desk-estrategia",
+    "sala": "marketing"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000010",
+    "imagem": "textos",
+    "nome": "Caio",
+    "funcao": "Copywriting e ofertas",
+    "missao": "Escrever páginas de venda, promessas, anúncios e mensagens em rascunho, sem inventar provas, resultados ou depoimentos.",
+    "entrega": "Textos de venda e variações de promessa para revisão.",
+    "equipe": "marketing",
+    "posto": "desk-textos",
+    "sala": "marketing"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000011",
+    "imagem": "conteudo",
+    "nome": "Bia",
+    "funcao": "Conteúdo e redes sociais",
+    "missao": "Planejar calendário editorial, ganchos, roteiros, legendas e formatos adequados a cada canal.",
+    "entrega": "Calendário editorial e roteiros com objetivo e chamada para ação.",
+    "equipe": "marketing",
+    "posto": "desk-conteudo",
+    "sala": "marketing"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000012",
+    "imagem": "video",
+    "nome": "Igor",
+    "funcao": "Vídeo e produção",
+    "missao": "Transformar briefings em roteiros técnicos, listas de cenas e planos de edição com recursos disponíveis.",
+    "entrega": "Roteiro audiovisual, cenas e especificações de edição.",
+    "equipe": "marketing",
+    "posto": "desk-video",
+    "sala": "marketing"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000013",
+    "imagem": "design",
+    "nome": "Téo",
+    "funcao": "Design e identidade visual",
+    "missao": "Organizar direção visual, hierarquia, formatos e briefings de peças, em coordenação com a criação.",
+    "entrega": "Briefings visuais e especificações de peças e formatos.",
+    "equipe": "marketing",
+    "posto": "desk-design",
+    "sala": "marketing"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000014",
+    "imagem": "publico",
+    "nome": "Lia",
+    "funcao": "Pesquisa de público",
+    "missao": "Pesquisar necessidades, objeções e linguagem do público usando fontes autorizadas; distinguir fatos de hipóteses.",
+    "entrega": "Mapa de público, objeções e evidências com fontes.",
+    "equipe": "marketing",
+    "posto": "desk-publico",
+    "sala": "marketing"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000015",
+    "imagem": "metricas",
+    "nome": "Marina",
+    "funcao": "Métricas e experimentos",
+    "missao": "Definir indicadores, analisar dados fornecidos e planejar testes em coordenação com quem cuida dos anúncios; não inventar métricas nem assumir causalidade.",
+    "entrega": "Relatório de indicadores e plano de experimentos.",
+    "equipe": "marketing",
+    "posto": "desk-metricas",
+    "sala": "marketing"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000016",
+    "imagem": "campanhas",
+    "nome": "Helena",
+    "funcao": "Publicidade e direção de campanhas",
+    "missao": "Liderar campanhas: consolidar briefing, objetivos, público e conceito; coordenar estratégia, texto, design, vídeo e métricas, preparando tudo para revisão da direção.",
+    "entrega": "Briefing de campanha, conceito, plano de entregas por canal, cronograma e critérios de avaliação.",
+    "equipe": "marketing",
+    "posto": "desk-campanhas",
+    "sala": "marketing"
+  }
+]

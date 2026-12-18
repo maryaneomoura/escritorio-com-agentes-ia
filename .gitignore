@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+.env
+*.tsbuildinfo
+.DS_Store
+# Nunca suba contatos de clientes, listas de envio ou senhas.
+*.csv
